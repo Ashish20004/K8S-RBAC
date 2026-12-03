@@ -1,0 +1,17 @@
+apiVersion: v1
+data:
+  mapRoles: |
+    - rolearn: arn:aws:iam::673436240816:role/eksctl-roboshop-nodegroup-spot-NodeInstanceRole-s6ayXlea75lM
+      groups:
+      - system:bootstrappers
+      - system:nodes
+      username: system:node:{{EC2PrivateDNSName}}
+  mapUsers: |
+    - userarn: arn:aws:iam::673436240816:user/ashish
+      username: ashish
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-12-03T03:44:19Z"
+  name: aws-auth
+  namespace: kube-system
+  
