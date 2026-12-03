@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    eks.amazonaws.com/role-arn: arn:aws:iam::673436240816:role/eksctl-roboshop-addon-iamserviceaccount-robos-Role1-vefyDYZ9Yqgg
+  labels:
+    app.kubernetes.io/managed-by: eksctl
+  name: roboshop-secret-reader
+  namespace: roboshop
+ 
